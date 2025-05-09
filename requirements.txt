@@ -1,0 +1,4 @@
+opencv-python
+cvlib
+tensorflow
+paho-mqtt
