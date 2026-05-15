@@ -1,0 +1,20 @@
+# Environnements Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Modèles YOLO (trop volumineux pour GitHub - voir README)
+*.weights
+.cvlib/object_detection/yolo/yolov4.weights
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
